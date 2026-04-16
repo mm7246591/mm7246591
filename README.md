@@ -1,16 +1,47 @@
-Frontend engineer with hands-on experience in building and maintaining admin systems and WebView-based applications using Vue 3 and TypeScript. Focused on improving code quality, scalability, and development efficiency through frontend architecture and tooling optimization.
+## 🧠 About Me
 
-## ✉️ About me
+- 🎓 B.S. in Information Communication, Yuan Ze University
+- 💼 Frontend Engineer @ eCloud Mobile Corp
+- 🚀 Focused on **Frontend Architecture, Performance, and Engineering Practices**
 
---> YZU information Communication
---> eCloud Mobile Corp
---> trying to becoming Front end
+I have hands-on experience with Vue 3 and TypeScript in real-world products, and I actively work on improving system maintainability, development workflow, and overall engineering quality.
 
-### 🔧 Technologies & Tools
+---
 
-<img align = "left" width = "32px" src = "https://upload.wikimedia.org/wikipedia/commons/f/f1/Vue.png">
-<img align = "left" width = "32px" src = "https://upload.wikimedia.org/wikipedia/commons/f/f1/Vitejs-logo.svg">
-<img align = "left" width = "27px" src = "https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg">
-<img align = "left" width = "100px" src = "https://element-plus.org/images/element-plus-logo.svg">
-<img align = "left" width = "30px" src = "https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg">
-<br/>
+## ⚙️ Tech Stack
+
+### 🖥 Frontend
+
+- Vue 3 (Composition API)
+- TypeScript / JavaScript (ES6+)
+- Tailwind CSS
+- Element Plus
+
+### 🛠 Tooling & Engineering
+
+- Vite (Build Optimization)
+- Git / Git Flow (Team Collaboration)
+- Modular Architecture Design
+- API Integration & Error Handling Strategy
+
+---
+
+## 🚀 Engineering Experience
+
+- ⚡ **Migrated legacy project from Vue CLI to Vite**
+  - Significantly improved build speed and developer experience
+
+- 🧠 **Introduced TypeScript into existing project**
+  - Reduced runtime errors and improved maintainability
+
+- 🧩 **Designed modular architecture using Composition API**
+  - Enhanced reusability and scalability of components
+
+---
+
+## 📈 Current Focus
+
+- Frontend architecture design
+- Performance optimization
+- Scalable project structure
+- Engineering workflow improvement
