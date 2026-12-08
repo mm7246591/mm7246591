@@ -1,47 +1,74 @@
+# Hi, I'm Boyan Chen 👋
+
+Frontend Engineer | Vue 3 & TypeScript | AI-Assisted Development
+
 ## 🧠 About Me
 
 - 🎓 B.S. in Information Communication, Yuan Ze University
 - 💼 Frontend Engineer @ eCloud Mobile Corp
-- 🚀 Focused on **Frontend Architecture, Performance, and Engineering Practices**
+- 💻 2+ years of professional frontend development experience
+- 🚀 Focused on **Frontend Architecture, Maintainability, and Engineering Practices**
 
-I have hands-on experience with Vue 3 and TypeScript in real-world products, and I actively work on improving system maintainability, development workflow, and overall engineering quality.
+I build and maintain real-world applications, including SaaS platforms, POS management systems, enterprise applications, and mobile App WebViews.
+
+My approach to frontend development goes beyond feature implementation. I care about component responsibilities, predictable data flow, maintainable architecture, and developer experience.
+
+I also actively integrate AI agents into my engineering workflow to support technical analysis, implementation, refactoring, and problem-solving.
 
 ---
 
 ## ⚙️ Tech Stack
 
-### 🖥 Frontend
+### 🖥️ Frontend
 
-- Vue 3 (Composition API)
+- Vue 3
 - TypeScript / JavaScript (ES6+)
+
+### 🎨 UI & Data Visualization
+
 - Tailwind CSS
 - Element Plus
+- Highcharts
 
-### 🛠 Tooling & Engineering
+### 🛠️ Tooling & Engineering
 
-- Vite (Build Optimization)
-- Git / Git Flow (Team Collaboration)
-- Modular Architecture Design
-- API Integration & Error Handling Strategy
+- Vite
+- Git / GitLab
+
+### 🤖 AI-Assisted Development
+
+- Claude Code
+- OpenAI Codex
+- Model Context Protocol (MCP)
+- Agent Skills
+- AGENTS.md
+- Spec-first Development
 
 ---
 
-## 🚀 Engineering Experience
+## 📚 Currently Learning
 
-- ⚡ **Migrated legacy project from Vue CLI to Vite**
-  - Significantly improved build speed and developer experience
-
-- 🧠 **Introduced TypeScript into existing project**
-  - Reduced runtime errors and improved maintainability
-
-- 🧩 **Designed modular architecture using Composition API**
-  - Enhanced reusability and scalability of components
+- Nuxt 3 / 4
+- SSR / CSR / SSG / Hydration
+- Frontend Testing & Test Automation
+- Docker / Nginx
+- GitLab CI/CD
 
 ---
 
 ## 📈 Current Focus
 
-- Frontend architecture design
-- Performance optimization
-- Scalable project structure
-- Engineering workflow improvement
+- Frontend Architecture & System Design
+- Component Responsibility & Data Flow
+- Performance Optimization
+- Software Maintainability
+- Automated Testing
+- AI-Assisted Software Engineering
+
+---
+
+## 💡 Engineering Philosophy
+
+> Build what is necessary, keep the architecture understandable, and make future changes easier.
+
+I believe good frontend engineering is not only about making features work, but also about making systems easier to understand, maintain, and evolve.
